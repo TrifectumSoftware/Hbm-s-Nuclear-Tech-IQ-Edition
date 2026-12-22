@@ -1602,15 +1602,6 @@ public class AssemblyMachineRecipes extends GenericRecipes<GenericRecipe> {
 
 		/// IQ ///
 		// machina
-		this.register(new GenericRecipe("tile.drive_rack").setup(400, 200).outputItems(new ItemStack(ModBlocks.drive_rack, 1))
-			.inputItems(
-				new OreDictStack(AL.plateCast(), 6),
-				new OreDictStack(ANY_HARDPLASTIC.ingot(), 4),
-				new OreDictStack(STAINLESS.plate(), 6),
-				new ComparableStack(ModItems.circuit, 8, EnumCircuitType.MOLYCHIP),
-				new ComparableStack(ModItems.circuit, 6, EnumCircuitType.AERO)
-			)
-		);
 		this.register(new GenericRecipe("ass.growth_chamber").setup(400, 100).outputItems(new ItemStack(ModBlocks.machine_growth_chamber, 1))
 			.inputItems(
 				new OreDictStack(STEEL.plateCast(), 4),

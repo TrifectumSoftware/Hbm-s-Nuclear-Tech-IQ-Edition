@@ -225,9 +225,6 @@ public class ResourceManager {
 	//Cyclotron
 	public static final IModelCustom cyclotron = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/machines/cyclotron.obj")).asVBO();
 
-	//Drive Rack
-	public static final IModelCustom drive_rack = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/machines/drive_rack.obj")).asVBO();
-
 	//Waffle Iron
 	public static final IModelCustom waffle_iron = new HFRWavefrontObject(new ResourceLocation(RefStrings.MODID, "models/machines/waffle_iron.obj")).asVBO();
 
@@ -625,7 +622,6 @@ public class ResourceManager {
 	public static final ResourceLocation orbital_computer_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/spaceship_computer.png");
 	public static final ResourceLocation transporter_pad_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/transporter_pad.png");
 	public static final ResourceLocation hydroponic_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/hydroponic.png");
-	public static final ResourceLocation drive_rack_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/drive_rack.png");
 	public static final ResourceLocation waffle_iron_tex = new ResourceLocation(RefStrings.MODID, "textures/models/machines/waffle_iron.png");
 
 	//Flare Stack
